@@ -1,0 +1,15 @@
+<?php
+// Database connection
+$host = 'localhost';
+$user = 'uccum1oo9ko4y';
+$password = 'ahad@server';
+$database = 'dbalmfvizmkr71';
+
+// Create connection
+$conn = new mysqli($host, $user, $password, $database);
+
+// Check connection
+if ($conn->connect_error) {
+    die("Connection failed: " . $conn->connect_error);
+}
+?>
